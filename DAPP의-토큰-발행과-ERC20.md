@@ -41,5 +41,6 @@ contract ERC20Interface {
 
 
 ## 참고 사이트
-[Understanding ERC20](https://coincentral.com/understanding-erc20/)
-[ERC-20 Token Standard](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-20.md#events)
+* [Understanding ERC20](https://coincentral.com/understanding-erc20/)
+* [ERC-20 Token Standard](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-20.md#events)
+* [dApp은 토큰인가요? 코인인가요?](http://m.post.naver.com/viewer/postView.nhn?volumeNo=10225115&memberNo=39336576)
