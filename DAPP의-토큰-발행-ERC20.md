@@ -12,9 +12,9 @@ Ethereum 블록체인에서 스마트 계약에 사용되는 기술 표준으로
 contract ERC20Interface {
     // 총 토큰 공급량 반환
     function totalSupply() public constant returns (uint);
-    //tokenOwner 주소가 보유하는 토큰의 양 반
+    // tokenOwner 주소가 보유하는 토큰의 양 반환
     function balanceOf(address tokenOwner) public constant returns (uint balance);
-    //spender가 tokenOwner로부터 인출할 수 있는 금액을 반환
+    // spender가 tokenOwner로부터 인출할 수 있는 금액을 반환
     function allowance(address tokenOwner, address spender) public constant returns (uint remaining);
     // 지갑의 소유자가 직접 주소 to에 tokens 토큰 전송
     function transfer(address to, uint tokens) public returns (bool success);
