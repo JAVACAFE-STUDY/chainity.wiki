@@ -10,15 +10,64 @@ Ethereum 블록체인에서 스마트 계약에 사용되는 기술 표준으로
 // https://github.com/ethereum/EIPs/blob/master/EIPS/eip-20-token-standard.md
 // ----------------------------------------------------------------------------
 contract ERC20Interface {
-
+    /**
+     *
+     * @return 총 토큰 공급량 반환
+     */
     function totalSupply() public constant returns (uint);
+    /**
+     * okenOwner 주소가 보유하는 토큰의 양
+     * @param tokenOwner
+     * @return
+     */
     function balanceOf(address tokenOwner) public constant returns (uint balance);
+    /**
+     * okenOwner가 spender로부터 인출할 수 있는 금액을 반환
+     * @param tokenOwner
+     * @param spender
+     * @return
+     */
     function allowance(address tokenOwner, address spender) public constant returns (uint remaining);
+    /**
+     * 지갑의 소유자의 토큰 전송
+     * @param to 토큰을 보낼 주소
+     * @param tokens 토큰
+     * @return 전송 성공 여부
+     */
     function transfer(address to, uint tokens) public returns (bool success);
+    /**
+     * 
+     * @param spender
+     * @param tokens
+     * @return
+     */
     function approve(address spender, uint tokens) public returns (bool success);
+
+    /**
+     * 
+     * @param from
+     * @param to
+     * @param tokens
+     * @return
+     */
     function transferFrom(address from, address to, uint tokens) public returns (bool success);
 
+    /**
+     * 
+     * @param indexed
+     * @param indexed
+     * @param tokens
+     * @return
+     */
     event Transfer(address indexed from, address indexed to, uint tokens);
+
+    /**
+     * 
+     * @param indexed
+     * @param indexed
+     * @param tokens
+     * @return
+     */
     event Approval(address indexed tokenOwner, address indexed spender, uint tokens);
 }
 ```
