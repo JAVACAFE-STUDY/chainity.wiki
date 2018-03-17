@@ -45,4 +45,5 @@ contract ERC20Interface {
 * [Understanding ERC20](https://coincentral.com/understanding-erc20/)
 * [dApp은 토큰인가요? 코인인가요?](http://m.post.naver.com/viewer/postView.nhn?volumeNo=10225115&memberNo=39336576)
 * [Create your own crypto-currency](https://www.ethereum.org/token#automatic-selling-and-buying)
+* [ether](https://www.ethereum.org/ether)
 * [이더리움 발급 모델](https://blog.ethereum.org/2014/04/10/the-issuance-model-in-ethereum/)
