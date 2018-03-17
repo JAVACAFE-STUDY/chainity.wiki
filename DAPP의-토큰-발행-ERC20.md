@@ -1,6 +1,7 @@
 ## ERC20 (Ethereum Request for Comment)
 
-Ethereum 블록체인에서 스마트 계약에 사용되는 기술 표준으로, Ethereum 블록 체인의 주요 토큰은 ERC20과 호환됩니다.
+* Ethereum 블록체인에서 스마트 계약에 사용되는 기술 표준.
+* Ethereum 블록 체인의 주요 토큰은 ERC20과 호환됨.
 
 다음은 ERC20 표준을 충족시키기 위해 필요한 기능 및 이벤트를 선언하는 인터페이스 계약입니다.
 
