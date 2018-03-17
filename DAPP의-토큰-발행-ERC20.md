@@ -1,12 +1,10 @@
 ## ERC20 (Ethereum Request for Comment)
-
-* Ethereum 블록체인에서 스마트 계약에 사용되는 기술 표준.
+* Ethereum 블록체인에서 스마트 계약에 사용되는 표준 기술.
 * Ethereum 블록 체인의 주요 토큰은 ERC20과 호환됨.
 
 ```
 // ----------------------------------------------------------------------------
 // ERC20 표준을 충족시키기 위해 필요한 기능 및 이벤트가 선언된 인터페이스 계약
-// https://github.com/ethereum/EIPs/blob/master/EIPS/eip-20-token-standard.md
 // ----------------------------------------------------------------------------
 contract ERC20Interface {
     // 총 토큰 공급량 반환
@@ -41,6 +39,6 @@ contract ERC20Interface {
 ## Dapp에서 발행한 토큰을 운영하는 방식
 
 
-
-#### 참조
+## 참고 사이트
 [Understanding ERC20](https://coincentral.com/understanding-erc20/)
+[ERC-20 Token Standard](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-20.md#events)
