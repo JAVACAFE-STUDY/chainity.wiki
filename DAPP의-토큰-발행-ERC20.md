@@ -15,12 +15,14 @@ contract ERC20Interface {
      * @return 총 토큰 공급량 반환
      */
     function totalSupply() public constant returns (uint);
+
     /**
      * okenOwner 주소가 보유하는 토큰의 양
      * @param tokenOwner
      * @return
      */
     function balanceOf(address tokenOwner) public constant returns (uint balance);
+
     /**
      * okenOwner가 spender로부터 인출할 수 있는 금액을 반환
      * @param tokenOwner
@@ -28,6 +30,7 @@ contract ERC20Interface {
      * @return
      */
     function allowance(address tokenOwner, address spender) public constant returns (uint remaining);
+
     /**
      * 지갑의 소유자의 토큰 전송
      * @param to 토큰을 보낼 주소
@@ -35,6 +38,7 @@ contract ERC20Interface {
      * @return 전송 성공 여부
      */
     function transfer(address to, uint tokens) public returns (bool success);
+
     /**
      * 
      * @param spender
