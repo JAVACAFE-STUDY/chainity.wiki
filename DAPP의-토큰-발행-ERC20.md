@@ -39,3 +39,8 @@ contract ERC20Interface {
 ## Dapp에서 토큰 발행량 설정 (무엇을 기준으로 얼마나?)
 
 ## Dapp에서 발행한 토큰을 운영하는 방식
+
+
+
+#### 참조
+[Understanding ERC20](https://coincentral.com/understanding-erc20/)
