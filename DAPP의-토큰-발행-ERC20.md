@@ -12,20 +12,21 @@ Ethereum 블록체인에서 스마트 계약에 사용되는 기술 표준으로
 contract ERC20Interface {
     // 총 토큰 공급량 반환
     function totalSupply() public constant returns (uint);
-    // tokenOwner 주소가 보유하는 토큰의 양 반환
+    // tokenOwner 주소가 보유하는 토큰 잔액 반환
     function balanceOf(address tokenOwner) public constant returns (uint balance);
-    // spender가 tokenOwner로부터 인출할 수 있는 금액을 반환
+    // spender에게 이체할 수 있는 tokenOwner가 승인한 토큰의 양을 반환
     function allowance(address tokenOwner, address spender) public constant returns (uint remaining);
-    // 지갑의 소유자가 직접 주소 to에 tokens 토큰 전송
+    // 내가 직접 to 주소에 tokens만큼 토큰 전송
     function transfer(address to, uint tokens) public returns (bool success);
-    // _spender가 지갑 소유자를 대신하여 _value만큼의 토큰을 여러 번 인출할 수 있도록 허용
+    // _spender가 나 대신하여 _value만큼의 토큰을 여러 번 인출할 수 있도록 허용
     function approve(address spender, uint tokens) public returns (bool success);
-    // 스마트 계약서를 통해 지갑 소유자를 대신하여 from 주소에서 to로 tokens만큼의 토큰 전송
+    // _from 주소에서 _to 주소에 _value 만큼의 토큰을 전송하고 Transfer 이벤트를 발생시킴
+    // 스마트 계약서를 통하여 나 대신 토큰 전송 가능 (from 계정이 승인해야 함)
     function transferFrom(address from, address to, uint tokens) public returns (bool success);
 
-    // 0 값 전송을 포함하여 토큰이 전송될 때 반드시 트리거
+    // 0 값 전송을 포함하여 토큰이 전송될 때 반드시 이벤트 발생시킴
     event Transfer(address indexed from, address indexed to, uint tokens);
-    // approve가 성공적으로 호출되면 반드시 트리
+    // approve가 성공적으로 호출되면 반드시 이벤트 발생시킴
     event Approval(address indexed tokenOwner, address indexed spender, uint tokens);
 }
 ```
