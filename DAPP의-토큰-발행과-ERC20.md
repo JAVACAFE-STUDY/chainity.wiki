@@ -13,7 +13,7 @@ contract ERC20Interface {
     // 주소가 tokenOwner인 다른 계정이 보유하는 토큰 잔액 반환
     function balanceOf(address tokenOwner) public constant returns (uint balance);
 
-    // tokenOwner가 승인한 spender에게 이체 가능 토큰의 양을 반환
+    // spender가 tokenOwner로부터 인출할 수 있는 토큰의 양을 반환
     function allowance(address tokenOwner, address spender) public constant returns (uint remaining);
 
     // 내가 직접 to 주소에 tokens만큼 토큰 전송
