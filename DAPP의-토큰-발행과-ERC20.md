@@ -23,7 +23,7 @@ contract ERC20Interface {
     function approve(address spender, uint tokens) public returns (bool success);
 
     // _from 주소에서 _to 주소에 _value 만큼의 토큰을 전송하고 Transfer 이벤트를 발생시킴
-    // 스마트 계약서를 통하여 나 대신 토큰 전송 가능 (from 계정이 승인해야 함)
+    // 스마트 계약서를 통해 나를 대신하여 토큰 전송 (from 계정이 승인해야 함)
     function transferFrom(address from, address to, uint tokens) public returns (bool success);
 
     // 0 값 전송을 포함하여 토큰이 전송될 때 반드시 이벤트 발생시킴
