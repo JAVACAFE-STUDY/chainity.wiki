@@ -19,7 +19,7 @@ contract ERC20Interface {
     // 내가 직접 to 주소에 tokens만큼 토큰 전송
     function transfer(address to, uint tokens) public returns (bool success);
 
-    // _spender가 나 대신하여 _value만큼의 토큰을 여러 번 인출할 수 있도록 허용
+    // _spender가 나를 대신하여 _value만큼의 토큰을 여러 번 인출할 수 있도록 허용
     function approve(address spender, uint tokens) public returns (bool success);
 
     // _from 주소에서 _to 주소에 _value 만큼의 토큰을 전송하고 Transfer 이벤트를 발생시킴
