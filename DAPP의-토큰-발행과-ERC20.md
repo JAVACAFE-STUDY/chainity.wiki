@@ -40,7 +40,10 @@ ether의 total supply(총 공급량)와 발행 비율은 2014년 presale에 모�
 * 6천만의 ether가 사전 판매 기부자들에 의해 만들어짐.
 * 1,200만 ether(위의 20%)가 개발기금으로 조성되었으며, 나머지는 Ethereum Foundation에 기부됨.
 * 광부에 의해 블록 하나당 5개의 ether가 생성됨.(대략 15 초)
-* 2-3 ethers are sometimes sent to another miner if they were also able to find a solution but his block wasn't included (called uncle/aunt reward)
+* 가끔 2-3 ether가 다른 광부에게 전달되지만, 그 블록은 블록체인에 포함되지 않는다.(uncle/aunt 보상이라고 부름)
+
+> Ethereum 네트워크가 비트코인과는 달리 unkle(낡은 블록)을 가지고 있는 이유?
+
 
 Ethereum 플랫폼에서 분산 응용 프로그램을 구동하는 cryptofuel인 Ether(ETH)은 블록 마이닝 프로세스를 통해 일정한 연간 선형 속도로 발행됩니다. 이 비율은 pre-sale에서 구매할 총 ETH 금액의 0.3 배입니다.
 
