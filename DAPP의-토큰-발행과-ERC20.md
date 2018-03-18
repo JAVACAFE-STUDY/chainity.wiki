@@ -29,7 +29,7 @@ contract ERC20Interface {
     // 0 값 전송을 포함하여 토큰이 전송될 때 반드시 이벤트 발생시킴
     event Transfer(address indexed from, address indexed to, uint tokens);
 
-    // approve가 호출되면 반드시 이벤트 발생시킴
+    // approve가 호출될 때 반드시 이벤트 발생시킴
     event Approval(address indexed tokenOwner, address indexed spender, uint tokens);
 }
 ```
