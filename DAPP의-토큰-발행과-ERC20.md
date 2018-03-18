@@ -54,6 +54,15 @@ contract ERC20Interface {
 
 ## Dapp에서 발행한 토큰을 운영하는 방식
 
+이더리움(Ethereum) 네트워크는 그 안에서 자체적으로 통용되는, ‘이더(Ether)’라는 화폐를 가지고 있다. 이더는 여러가지 가상자산들간의 효율적인 교환을 가능케하는 매개물의 역할을 하며, 또한 트랜잭션 수수료(transaction fee)를 지불하기 위한 방법을 제공한다. 사용자의 편의와 향후 있을 지 모르는 논쟁을 예방하는 차원에서, 이더(Ether)의 각 단위에 대한 명칭은 다음과 같이 미리 정해졌다. (비트코인 명칭과 관련하여 벌어지는 논쟁 참조)
+
+* 1: wei
+* 10<sup>12</sup>: szabo
+* 10<sup>15</sup>: finney
+* 10<sup>18</sup>: ether
+
+“이더(ether)”는 일반 거래(transaction)를 위해, “피니(finney)”는 를 위해, 그리고 “싸보(szabo)”와 “웨이(wei)”가 수수료나 프로토콜 도입 등과 관련된 기술적논의를 위해 사용될 것으로 기대된다.
+
 ## 참고 사이트
 * [ERC-20 Token Standard](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-20.md#events)
 * [Understanding ERC20](https://coincentral.com/understanding-erc20/)
