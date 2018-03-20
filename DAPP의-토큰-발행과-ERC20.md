@@ -61,7 +61,7 @@ contract ERC20Interface {
 * 10<sup>15</sup>: finney
 * 10<sup>18</sup>: ether
 
-“이더(ether)”는 일반 거래(transaction)를 위해, “피니(finney)”는 를 위해, 그리고 “싸보(szabo)”와 “웨이(wei)”가 수수료나 프로토콜 도입 등과 관련된 기술적논의를 위해 사용될 것으로 기대된다.
+“이더(ether)”는 일반 거래(transaction)를 위해, “피니(finney)”는 소액결제를 위해, 그리고 “싸보(szabo)”와 “웨이(wei)”가 수수료나 프로토콜 도입 등과 관련된 기술적논의를 위해 사용될 것으로 기대된다.
 
 ## 참고 사이트
 * [ERC-20 Token Standard](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-20.md#events)
