@@ -1,8 +1,8 @@
 ## Account Abstraction
 
-#### [EIPs 86: Proposed initial abstraction changes for Metropolis ](https://github.com/ethereum/EIPs/issues/86)
+#### [EIP 86: Proposed initial abstraction changes for Metropolis ](https://github.com/ethereum/EIPs/issues/86)
 
-> EIPs(Ethereum Improvement Proposals)는 이더리움의 기술적인 부분에 대한 기준과 방향을 기술해 놓은 제안서를 말한다.
+> EIP(Ethereum Improvement Proposals)는 이더리움의 기술적인 부분에 대한 기준과 방향을 기술해 놓은 제안서를 말한다.
 
 #### [이더리움 메트로폴리스 3가지 변경사항](https://themerkle.com/top-3-ethereum-metropolis-changes-to-look-forward-to/)
 
