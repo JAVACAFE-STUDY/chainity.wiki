@@ -1,10 +1,10 @@
 ## Account Abstraction
 
-#### [EIP 86: Proposed initial abstraction changes for Metropolis ](https://github.com/ethereum/EIPs/issues/86)
+### [EIP 86: Proposed initial abstraction changes for Metropolis ](https://github.com/ethereum/EIPs/issues/86)
 
 > EIP(Ethereum Improvement Proposals)는 이더리움의 기술적인 부분에 대한 기준과 방향을 기술해 놓은 제안서를 말한다.
 
-#### [이더리움 메트로폴리스 3가지 변경사항](https://themerkle.com/top-3-ethereum-metropolis-changes-to-look-forward-to/)
+### [이더리움 메트로폴리스 3가지 변경사항](https://themerkle.com/top-3-ethereum-metropolis-changes-to-look-forward-to/)
 
 > 메트로폴리스는 이더리움의 로드맵 중 하나. (자세한 설명은 [여기](https://www.tscbgroup.com/single-post/2017/10/20/%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-%EB%B9%84%EC%9E%94%ED%8B%B0%EC%9B%80%EC%9D%98-%EC%9D%98%EB%AF%B8%EC%99%80-%EB%B0%A9%ED%96%A5))
 
@@ -12,7 +12,9 @@
 
 좀 더 구체적으로 말해서, 이 변경은 외부 계정을 제어하는​​데 사용되는 개인 키가 현재 사용 중인 서명 체계에 비해 양자(quantum) 컴퓨터에서 실행되는 공격에 덜 취약하다는 것을 의미합니다. 사용자는 해시 사다리와 같은 다른 보안 체계의 이점을 누릴 수 있습니다. <u>보안 변경 이외에도 계정 추상화를 사용하면 계약에 따라 가스 요금을 지불할 수 있습니다.</u> 이 개념은 현재 이 개념을 뒷받침할 클라이언트 표준이 없기 때문에이 후반 부분은 네트워크에서 제대로 사용하는 데 시간이 걸릴 것입니다.
 
-#### [What is the ethereum account abstraction?](https://ethereum.stackexchange.com/questions/18977/what-is-the-ethereum-account-abstraction/19456)
+### [Understanding Serenity, Part I: Abstraction - Posted by Vitalik Buterin](https://blog.ethereum.org/2015/12/24/understanding-serenity-part-i-abstraction/)
+
+### [What is the ethereum account abstraction?](https://ethereum.stackexchange.com/questions/18977/what-is-the-ethereum-account-abstraction/19456)
 
 Ethereum에는 두 가지 유형의 계정이 있습니다. 첫째, 지갑에 있는 계정과 같은 개인 키로 제어되는 외부 계정(EOA)이 있습니다. 그런 다음 블록 계정에 배포된 코드에 의해 제어되는 계약 계정(Contract Account)이 있습니다. 
 
