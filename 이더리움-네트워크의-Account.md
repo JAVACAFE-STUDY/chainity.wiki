@@ -6,7 +6,7 @@
 
 #### [이더리움 메트로폴리스 3가지 변경사항](https://themerkle.com/top-3-ethereum-metropolis-changes-to-look-forward-to/)
 
-> 메트로폴리스는 이더리움의 로드맵 4단계 중 하나임. (자세한 설명은 [여기](https://www.tscbgroup.com/single-post/2017/10/20/%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-%EB%B9%84%EC%9E%94%ED%8B%B0%EC%9B%80%EC%9D%98-%EC%9D%98%EB%AF%B8%EC%99%80-%EB%B0%A9%ED%96%A5))
+> 메트로폴리스는 이더리움의 로드맵 중 하나. (자세한 설명은 [여기](https://www.tscbgroup.com/single-post/2017/10/20/%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-%EB%B9%84%EC%9E%94%ED%8B%B0%EC%9B%80%EC%9D%98-%EC%9D%98%EB%AF%B8%EC%99%80-%EB%B0%A9%ED%96%A5))
 
 기술적 전문 용어로 돌아가지 않고 계정 추상화를 설명하는 것은 어렵습니다. 계정 추상화를 통해 사용자는 smart contract의 형태로 개인 키를 소유한 지갑 주소를 '정의'할 수 있습니다. 이것은 많은 비 개발자들에게 지나치게 흥미로운 것은 아니지만이 새로운 기능을 사용하면 몇 가지 이점이 있습니다. 특히 계정 보안을 매우 중요하게 생각하는 사용자는 이 변경사항을 조사하고 싶을 수 있습니다. 
 
