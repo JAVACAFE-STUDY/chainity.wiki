@@ -1,3 +1,7 @@
+# 라이트코인이란?
+
+2011년 10월 7일, 구글의 전 소프트웨어 엔지니어이자 코인베이스(Coinbase)의 디렉터였던 찰리 리(Charlie Lee)에 의해 공개된 암호화폐이다. 따라서 찰리 리가 각종 미디어에 나와 라이트코인을 대변하는 모습을 쉽게 볼 수 있다. 대한민국 내 암호화폐 투자자들 사이에서 쓰이는 비공식 약칭은 라코이다. 시가총액으로 2018년 2월 현재 세계 5위권 내에 든다.
+
 # 지갑 종류와 장단점
 
 ## 거래소 지갑
@@ -70,3 +74,4 @@ USB 와 같이 실제로 존재하는 장치입니다. 당신의 코인을 안�
 * [하드웨어 지갑 알아보기](https://medium.com/the-litecoin-school-of-crypto/6-%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EC%A7%80%EA%B0%91-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0-1b8be6a0773f)
 * [Ledger Nano S 사용설명서 - 초기설정](http://cointalk.co.kr/bbs/board.php?bo_table=beginner&wr_id=669&sca=%EC%9D%BC%EB%B0%98)
 * [어느 이더리움 지갑을 사용할 것인가](http://www.chaintalk.io/archive/ethereum_guide/108)
+* [Ethereum에서 지갑(full node) 없이 쓸 수 있는 DAPP만들기](https://medium.com/@majecty/ethereum%EC%97%90%EC%84%9C-%EC%A7%80%EA%B0%91-full-node-%EC%97%86%EC%9D%B4-%EC%93%B8-%EC%88%98-%EC%9E%88%EB%8A%94-dapp%EB%A7%8C%EB%93%A4%EA%B8%B0-8d66c88705c)
