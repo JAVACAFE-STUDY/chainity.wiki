@@ -21,32 +21,25 @@ Metamask를 통해 유저 등록 및 관리
 2. 별도의 회원 가입 없이 등록된 account를 이용하여 sign-in
 3. Metamask를 통해 sigin-in
 
+<p align="center">
 [[images/criptokitties_sign-in.png]]
-
-_로그인 화면_
-
+로그인 화면
 [[images/criptokitties_wrong-network.png]]
-
-_metamask의 network가 main으로 설정되지 않았을 때_
-
+metamask의 network가 main으로 설정되지 않았을 때
 [[images/criptokitties_my-kitties.png]]
-
-_로그인 후 첫화면_
+로그인 후 첫화면
+</p>
 ## 토큰 전송 방식
 ETH 전송을 통해 고양이를 구매, 판매, 교배
 여기서 토큰 전송은 Metamask를 이용
 
+<p align="center">
 [[images/criptokitties_marketplace.png]]
-
-_마켓플레이스_
-
+마켓플레이스
 [[images/criptokitties_buy-cat.png]]
-
-_구매_  
-
-[[images/criptokitties_failed-to-buy.png]]  
-
-_구매 실패_
-
+구매
+[[images/criptokitties_failed-to-buy.png]]
+구매 실패
+</p>
 ## 비즈니스 모델
 고양이를 사고 파는 과정에서 이더리움을 주고받으면 3.75% 수수료를 받는 방식
