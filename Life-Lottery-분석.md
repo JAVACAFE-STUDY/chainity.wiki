@@ -1,4 +1,7 @@
-# Life Lottery
+# [Life Lottery](https://www.stateofthedapps.com/dapps/life-lottery)
+
+[Client for the ETHLottery](https://github.com/re2005/ETHLottery-Client)
+[Ethereum TX Hash Lottery](https://github.com/renasboy/ETHLottery)
 
 ## 특징
 ETHLottery는 Ethereum 블록 체인 기술을 기반으로 하는 100% 공정한 복권이다. 결과는 미래에 생성되는 특정 Ethereum Block Hash를 기반으로 선택되므로 미리 계산할 수 없다. 
