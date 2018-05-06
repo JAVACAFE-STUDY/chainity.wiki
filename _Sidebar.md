@@ -6,6 +6,7 @@
 ### dapp 리서치
 * [CryptoKitties 분석](https://github.com/JAVACAFE-STUDY/community-rewards/wiki/CryptoKitties-%EB%B6%84%EC%84%9D)
 * [Rock Paper Scissors 분석](https://github.com/JAVACAFE-STUDY/community-rewards/wiki/Rock-Paper-Scissors)
+* [Life-Lottery 분석](https://github.com/JAVACAFE-STUDY/community-rewards/wiki/Life-Lottery-%EB%B6%84%EC%84%9D)
 
 ### 사용자 스토리 워크샵
 * [Elevator pitch](elevator-pitch)
