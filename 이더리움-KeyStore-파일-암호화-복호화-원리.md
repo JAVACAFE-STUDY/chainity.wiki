@@ -12,7 +12,8 @@ Private Key를 탈취당하는 경우 지갑에 보관중인 모든 암호화폐
 
 ## KeyStore 구조
 ```
-$ cat ~/.ethereum/keystore/UTC--<created_date_time>--7cef57fd7faa78c4132e7c748115528e187042a4  {
+$ cat ~/.ethereum/keystore/UTC--<created_date_time>--7cef57fd7faa78c4132e7c748115528e187042a4  
+{
 	"address": "7cef57fd7faa78c4132e7c748115528e187042a4",
 	"crypto": {
 		"cipher": "aes-128-ctr",
