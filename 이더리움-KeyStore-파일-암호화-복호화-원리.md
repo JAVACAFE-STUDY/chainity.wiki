@@ -44,7 +44,7 @@ $ cat ~/.ethereum/keystore/UTC--<created_date_time>--7cef57fd7faa78c4132e7c74811
  - **mac** : KeyStore 파일 사용 시, 패스워드 입력값 검증을 위해 사용됨
 
 ### 입력 받은 패스워드 암호화
-패스워드는 복호화를 진행 할 수 없게끔, 단방향 암호화 알고리즘 중 하나인 Scrypt를 사용하여 패스워드를 암호화합니다. 이 값을 **Derived Key**라고 합니다.
+패스워드는 복호화를 진행 할 수 없게끔, 단방향 암호화 알고리즘 중 하나인 Scrypt를 사용하여 패스워드를 암호화합니다. 이 결과 값을 **Derived Key**라고 합니다.
 
  - **kdf(Key Derivation Function)** : 암호화 알고리즘의 이름입니다. Scrypt를 사용합니다.
  - **kdfparams** : kdf에서 필요한 요소들을 기재합니다. kdf를 Scrypt로 선택했으므로, 하위 항목들은 Scrypt에 필요한 인자들이 들어가게 됩니다.
