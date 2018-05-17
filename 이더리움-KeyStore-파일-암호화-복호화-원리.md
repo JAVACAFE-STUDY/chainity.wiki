@@ -1,4 +1,4 @@
-# 이더리움 KeyStore 파일 암호/복호화 원리
+# 이더리움 KeyStore 파일 암호화/복호화 원리
 
 ## KeyStore 파일이란?
 이더리움 KeyStore 파일은 이더리움 __Private Key를 암호화한 내용__을 가지고 있습니다.
