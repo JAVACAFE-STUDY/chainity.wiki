@@ -38,7 +38,7 @@ db.issues.remove({
 https://docs.mongodb.com/manual/core/bulk-write-operations/
 
 ## export
-[설치경로]/bin/mongoexport --db admin --collection users --out issues.json
+[설치경로]/bin/mongoexport --db admin --collection issues --out issues.json
 
 ## import
 [설치경로]/bin/mongoimport --host 127.0.0.1 --port 27017 --collection issues --db admin --file issues.json
