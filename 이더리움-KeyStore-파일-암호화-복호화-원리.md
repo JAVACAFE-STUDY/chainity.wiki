@@ -64,7 +64,7 @@ Private Key는 복호화하여 트랜잭션 서명에 사용해야 합니다.따
 
 ### mac 생성
 KeyStore 파일을 사용할 때, 사용자가 입력한 패스워드의 일치 여부를 확인하는 용도로 사용됩니다.
-이 값은 **Derived Key(32byte)**의 뒷부분 16byte와 **Cipher Text(32byte)**를 이어붙인 값을 SHA3–256 해시함수로 암호화합니다.
+이 값은 **Derived Key**(32byte)의 뒷부분 16byte와 **Cipher Text**(32byte)를 이어붙인 값을 SHA3–256 해시함수로 암호화합니다.
 
 
 ## 패스워드 검증 방법
