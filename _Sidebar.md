@@ -14,3 +14,4 @@
 
 ### 산출물
 * [Data scheme](https://docs.google.com/spreadsheets/d/1AGXc1wfkTmRiDrOoUc2OWF6jJjqszuCtf2dAQcll0O8/edit?usp=sharing)
+* [유저 시나리오](https://drive.google.com/open?id=1mKwvGeVybVOQ8fJjHzZN6d1ZYDQY9NPi4diUzbnIfKw)
